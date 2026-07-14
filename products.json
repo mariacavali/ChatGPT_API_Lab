@@ -1,0 +1,80 @@
+[
+  {
+    "product_id": 15970,
+    "original_name": "Turtle Check Men Navy Blue Shirt",
+    "metadata": {
+      "category": "Apparel",
+      "subcategory": "Topwear",
+      "product_type": "Shirts",
+      "colour": "Navy Blue",
+      "gender": "Men",
+      "usage": "Casual",
+      "season": "Fall"
+    },
+    "generated_listing": {
+      "title": "Turtle Check Men Navy Blue Casual Shirt - Fall Essential",
+      "description": "Elevate your casual wardrobe with the Turtle Check Men Navy Blue Shirt, a versatile topwear piece designed specifically for the modern man. Crafted from a comfortable and breathable fabric blend, this navy blue shirt features a distinctive checkered pattern in white and subtle shades of blue, adding a touch of classic style to your look. Its full-sleeve design with a button-down front and neatly tailored collar make it ideal for both relaxed fall outings and casual office wear. The shirt is designed to offer a perfect fit, ensuring ease of movement and all-day comfort. Pair this stylish and durable shirt with your favorite jeans or chinos to achieve an effortlessly smart-casual vibe for the fall season.",
+      "features": [
+        "100% cotton blend fabric for breathability and comfort",
+        "Classic navy blue base with white and blue checkered pattern",
+        "Full sleeves with buttoned cuffs for versatile styling",
+        "Tailored fit with a structured collar and button-down front",
+        "Perfect for casual and semi-formal occasions in fall"
+      ],
+      "keywords": "men's casual shirt, navy blue shirt, checkered shirt, fall shirts for men, cotton casual shirt, men's topwear, button-down shirt, full sleeve shirt, stylish men's shirt, casual fall wear, Turtle Check shirt"
+    },
+    "status": "success"
+  },
+  {
+    "product_id": 39386,
+    "original_name": "Peter England Men Party Blue Jeans",
+    "metadata": {
+      "category": "Apparel",
+      "subcategory": "Bottomwear",
+      "product_type": "Jeans",
+      "colour": "Blue",
+      "gender": "Men",
+      "usage": "Casual",
+      "season": "Summer"
+    },
+    "generated_listing": {
+      "title": "Peter England Men Party Blue Slim Fit Jeans for Summer",
+      "description": "Step out in style with the Peter England Men Party Blue Jeans, perfectly designed for casual summer outings. Crafted from premium denim fabric, these jeans offer a comfortable fit with excellent breathability for warm weather. The rich blue hue blends seamlessly with your party and casual wardrobe, while the slim-fit cut enhances your silhouette for a trendy look. Featuring classic five-pocket styling, subtle fading, and reinforced stitching, these jeans promise durability and a sophisticated edge. Ideal for men seeking a blend of comfort, style, and versatility, these jeans are a must-have for your seasonal apparel collection.",
+      "features": [
+        "Premium blue denim fabric for durability and comfort",
+        "Slim-fit design enhances the modern, stylish look",
+        "Classic five-pocket layout for practical use",
+        "Subtle fading and whiskering for a trendy worn-in effect",
+        "Reinforced stitching ensures long-lasting wear"
+      ],
+      "keywords": "Peter England jeans, men's blue jeans, slim fit jeans, casual jeans for men, summer jeans, party wear jeans, durable denim pants, stylish men's bottomwear, breathable jeans, premium denim, blue slim jeans, men's fashion jeans, trendy men's jeans"
+    },
+    "status": "success"
+  },
+  {
+    "product_id": 59263,
+    "original_name": "Titan Women Silver Watch",
+    "metadata": {
+      "category": "Accessories",
+      "subcategory": "Watches",
+      "product_type": "Watches",
+      "colour": "Silver",
+      "gender": "Women",
+      "usage": "Casual",
+      "season": "Winter"
+    },
+    "generated_listing": {
+      "title": "Titan Women Silver Watch - Elegant Casual Winter Accessory",
+      "description": "Elevate your everyday look with the Titan Women Silver Watch, a perfect blend of sophistication and casual style. Designed exclusively for women, this exquisite silver wristwatch features a sleek, polished silver dial paired with a finely crafted stainless steel mesh strap, ensuring both durability and comfort. Its minimalist round face with subtle hour markers and slender hands enhances a clean, modern aesthetic suitable for winter wear and beyond. Lightweight yet robust, this watch complements any casual outfit while offering reliable timekeeping. The silver-tone finish adds a touch of glamour, making it an ideal accessory for daytime outings or relaxed evening gatherings. Whether gifting or personal indulgence, this Titan watch combines elegance and practicality for the discerning woman.",
+      "features": [
+        "Polished silver stainless steel mesh strap for comfort and style",
+        "Minimalist round silver dial with clear hour markers",
+        "Durable stainless steel casing with a smooth finish",
+        "Quartz movement for accurate timekeeping",
+        "Water resistant, suitable for daily winter wear"
+      ],
+      "keywords": "Titan women watch, silver watch for women, casual women's watch, winter accessories, stainless steel watch, minimalist women's watch, elegant wristwatch, quartz watch women, durable silver watch, Titan brand watch, women's fashion watch, everyday women's watch"
+    },
+    "status": "success"
+  }
+]

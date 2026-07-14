@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Leather Backpack",
+    "price": 89.99,
+    "category": "Bags"
+  },
+  {
+    "name": "Wireless Headphones",
+    "price": 129.99,
+    "category": "Electronics"
+  }
+]
